@@ -1,27 +1,10 @@
-## Privacy
+# Privacy Policy
 
-### Introduction
-We are committed to protecting your privacy. This Privacy Policy outlines that we do not collect, use, or process any personal data from our users.
+The Elasticsearch plugin connects Dify to the Elasticsearch endpoint you configure. It uses your connection settings and credentials to validate the connection and authenticate tool requests.
 
-### Information Collection
-We do not collect any personal information through our plugin.
+- **Query** sends the target index and query parameters to your Elasticsearch endpoint and returns matching documents to the Dify workflow.
+- **Create** sends the target index, document ID, and document content to your Elasticsearch endpoint. The document is stored by that Elasticsearch instance.
 
+The plugin does not independently collect or retain credentials, queries, documents, or results. Dify manages saved credentials and workflow data according to its own settings. Your Elasticsearch operator controls retention, logging, and access on the configured endpoint.
 
-### Use of Information
-Since we do not collect any personal information, there is no data to use for any purpose.
-
-### Sharing of Information
-We do not share any information with third parties, as we do not collect any data.
-
-### Data Security
-As no data is collected, there is no need for data security measures related to personal information.
-
-### Your Rights
-You retain full privacy rights, as no personal data is collected or stored.
-
-### Changes to This Policy
-We reserve the right to update or modify this Privacy Policy at any time. Changes will be effective immediately upon posting to our website.
-
-### Contact Us
-If you have any questions about this Privacy Policy, please contact us at [quicksandzn@gmail.com].
-
+For questions, contact [quicksandzn@gmail.com](mailto:quicksandzn@gmail.com).

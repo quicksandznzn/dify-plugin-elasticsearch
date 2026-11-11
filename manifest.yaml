@@ -1,7 +1,9 @@
-version: 0.0.7
+version: 0.0.8
 type: plugin
 author: quicksandzn
 name: elasticsearch
+repo: https://github.com/quicksandznzn/dify-plugin-elasticsearch
+contact: quicksandzn@gmail.com
 label:
   en_US: Elasticsearch
   ja_JP: Elasticsearch
@@ -13,6 +15,8 @@ description:
   zh_Hans: 'Elasticsearch '
   pt_BR: 'Elasticsearch '
 icon: icon.svg
+tags:
+  - search
 resource:
   memory: 268435456
   permission:
